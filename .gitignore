@@ -1,0 +1,13 @@
+﻿target/
+.idea/
+*.iml
+tomcat.*/
+*.log
+.DS_Store
+
+# Local credentials (real values must never be committed)
+src/main/resources/app.properties
+src/main/resources/hibernate.cfg.xml
+
+# Oversized font archive (fonts already extracted alongside)
+src/main/webapp/assets/fonts/*.zip
